@@ -1,0 +1,165 @@
+{
+  "metadata": {
+    "generated_at": "2025-10-24T20:13:36.121442",
+    "total_recipes": 85,
+    "recipes_per_persona": 5,
+    "queries_per_recipe": 2
+  },
+  "personas": {
+    "experienced_cook": {
+      "total_queries": 10,
+      "queries": [
+        {
+          "query": "Can you provide the complete recipe for Aloo Matar?",
+          "source_recipe": "Aloo Matar",
+          "source_file": "C:\\PROGRAMOZAS\\CUBIX_EDU\\3_HET\\ai-asszisztens-webapp\\docs\\recipes\\aloo-matar.md"
+        },
+        {
+          "query": "What are the specific steps to prepare Aloo Matar using fresh ingredients?",
+          "source_recipe": "Aloo Matar",
+          "source_file": "C:\\PROGRAMOZAS\\CUBIX_EDU\\3_HET\\ai-asszisztens-webapp\\docs\\recipes\\aloo-matar.md"
+        },
+        {
+          "query": "How do I make Austro-Hungarian Cream of Horseradish Soup?",
+          "source_recipe": "Austro Hungarian Cream Of Horseradish Soup",
+          "source_file": "C:\\PROGRAMOZAS\\CUBIX_EDU\\3_HET\\ai-asszisztens-webapp\\docs\\recipes\\austro-hungarian-cream-of-horseradish-soup.md"
+        },
+        {
+          "query": "What ingredients do I need for Austro-Hungarian Cream of Horseradish Soup?",
+          "source_recipe": "Austro Hungarian Cream Of Horseradish Soup",
+          "source_file": "C:\\PROGRAMOZAS\\CUBIX_EDU\\3_HET\\ai-asszisztens-webapp\\docs\\recipes\\austro-hungarian-cream-of-horseradish-soup.md"
+        },
+        {
+          "query": "Can you provide the complete recipe for Baba Ganoush, including all ingredients and steps?",
+          "source_recipe": "Baba Ganoush",
+          "source_file": "C:\\PROGRAMOZAS\\CUBIX_EDU\\3_HET\\ai-asszisztens-webapp\\docs\\recipes\\baba-ganoush.md"
+        },
+        {
+          "query": "What is the best technique for broiling eggplants to achieve the perfect texture for Baba Ganoush?",
+          "source_recipe": "Baba Ganoush",
+          "source_file": "C:\\PROGRAMOZAS\\CUBIX_EDU\\3_HET\\ai-asszisztens-webapp\\docs\\recipes\\baba-ganoush.md"
+        },
+        {
+          "query": "How do I make bagels using the recipe with malt syrup?",
+          "source_recipe": "Bagels",
+          "source_file": "C:\\PROGRAMOZAS\\CUBIX_EDU\\3_HET\\ai-asszisztens-webapp\\docs\\recipes\\bagels.md"
+        },
+        {
+          "query": "What are the exact ingredients and steps for making bagels with vital wheat gluten?",
+          "source_recipe": "Bagels",
+          "source_file": "C:\\PROGRAMOZAS\\CUBIX_EDU\\3_HET\\ai-asszisztens-webapp\\docs\\recipes\\bagels.md"
+        },
+        {
+          "query": "How do I make Ketchup-based BBQ Sauce?",
+          "source_recipe": "Barbeque Sauce",
+          "source_file": "C:\\PROGRAMOZAS\\CUBIX_EDU\\3_HET\\ai-asszisztens-webapp\\docs\\recipes\\barbeque-sauce.md"
+        },
+        {
+          "query": "What ingredients do I need for Ketchup-based BBQ Sauce?",
+          "source_recipe": "Barbeque Sauce",
+          "source_file": "C:\\PROGRAMOZAS\\CUBIX_EDU\\3_HET\\ai-asszisztens-webapp\\docs\\recipes\\barbeque-sauce.md"
+        }
+      ]
+    },
+    "beginner_cook": {
+      "total_queries": 10,
+      "queries": [
+        {
+          "query": "What can I cook with potatoes and green peas?",
+          "source_recipe": "Aloo Matar",
+          "source_file": "C:\\PROGRAMOZAS\\CUBIX_EDU\\3_HET\\ai-asszisztens-webapp\\docs\\recipes\\aloo-matar.md"
+        },
+        {
+          "query": "Do you have any vegetarian recipes that are easy to make?",
+          "source_recipe": "Aloo Matar",
+          "source_file": "C:\\PROGRAMOZAS\\CUBIX_EDU\\3_HET\\ai-asszisztens-webapp\\docs\\recipes\\aloo-matar.md"
+        },
+        {
+          "query": "What can I cook with potatoes and horseradish?",
+          "source_recipe": "Austro Hungarian Cream Of Horseradish Soup",
+          "source_file": "C:\\PROGRAMOZAS\\CUBIX_EDU\\3_HET\\ai-asszisztens-webapp\\docs\\recipes\\austro-hungarian-cream-of-horseradish-soup.md"
+        },
+        {
+          "query": "Do you have any creamy soup recipes?",
+          "source_recipe": "Austro Hungarian Cream Of Horseradish Soup",
+          "source_file": "C:\\PROGRAMOZAS\\CUBIX_EDU\\3_HET\\ai-asszisztens-webapp\\docs\\recipes\\austro-hungarian-cream-of-horseradish-soup.md"
+        },
+        {
+          "query": "What can I cook with eggplants?",
+          "source_recipe": "Baba Ganoush",
+          "source_file": "C:\\PROGRAMOZAS\\CUBIX_EDU\\3_HET\\ai-asszisztens-webapp\\docs\\recipes\\baba-ganoush.md"
+        },
+        {
+          "query": "Do you have any vegetarian recipes?",
+          "source_recipe": "Baba Ganoush",
+          "source_file": "C:\\PROGRAMOZAS\\CUBIX_EDU\\3_HET\\ai-asszisztens-webapp\\docs\\recipes\\baba-ganoush.md"
+        },
+        {
+          "query": "What can I cook with bread flour?",
+          "source_recipe": "Bagels",
+          "source_file": "C:\\PROGRAMOZAS\\CUBIX_EDU\\3_HET\\ai-asszisztens-webapp\\docs\\recipes\\bagels.md"
+        },
+        {
+          "query": "Do you have any simple vegetarian recipes?",
+          "source_recipe": "Bagels",
+          "source_file": "C:\\PROGRAMOZAS\\CUBIX_EDU\\3_HET\\ai-asszisztens-webapp\\docs\\recipes\\bagels.md"
+        },
+        {
+          "query": "What can I cook with ketchup?",
+          "source_recipe": "Barbeque Sauce",
+          "source_file": "C:\\PROGRAMOZAS\\CUBIX_EDU\\3_HET\\ai-asszisztens-webapp\\docs\\recipes\\barbeque-sauce.md"
+        },
+        {
+          "query": "Do you have any simple BBQ sauce recipes?",
+          "source_recipe": "Barbeque Sauce",
+          "source_file": "C:\\PROGRAMOZAS\\CUBIX_EDU\\3_HET\\ai-asszisztens-webapp\\docs\\recipes\\barbeque-sauce.md"
+        }
+      ]
+    },
+    "quick_meal_seeker": {
+      "total_queries": 8,
+      "queries": [
+        {
+          "query": "How long does it take to make Aloo Matar?",
+          "source_recipe": "Aloo Matar",
+          "source_file": "C:\\PROGRAMOZAS\\CUBIX_EDU\\3_HET\\ai-asszisztens-webapp\\docs\\recipes\\aloo-matar.md"
+        },
+        {
+          "query": "Is Aloo Matar a quick and easy recipe to prepare?",
+          "source_recipe": "Aloo Matar",
+          "source_file": "C:\\PROGRAMOZAS\\CUBIX_EDU\\3_HET\\ai-asszisztens-webapp\\docs\\recipes\\aloo-matar.md"
+        },
+        {
+          "query": "How long does it take to make the Cream of Horseradish Soup?",
+          "source_recipe": "Austro Hungarian Cream Of Horseradish Soup",
+          "source_file": "C:\\PROGRAMOZAS\\CUBIX_EDU\\3_HET\\ai-asszisztens-webapp\\docs\\recipes\\austro-hungarian-cream-of-horseradish-soup.md"
+        },
+        {
+          "query": "Is this recipe easy to prepare, or does it take a lot of time?",
+          "source_recipe": "Austro Hungarian Cream Of Horseradish Soup",
+          "source_file": "C:\\PROGRAMOZAS\\CUBIX_EDU\\3_HET\\ai-asszisztens-webapp\\docs\\recipes\\austro-hungarian-cream-of-horseradish-soup.md"
+        },
+        {
+          "query": "How long does it take to make Baba Ganoush?",
+          "source_recipe": "Baba Ganoush",
+          "source_file": "C:\\PROGRAMOZAS\\CUBIX_EDU\\3_HET\\ai-asszisztens-webapp\\docs\\recipes\\baba-ganoush.md"
+        },
+        {
+          "query": "Is there a quicker way to prepare Baba Ganoush?",
+          "source_recipe": "Baba Ganoush",
+          "source_file": "C:\\PROGRAMOZAS\\CUBIX_EDU\\3_HET\\ai-asszisztens-webapp\\docs\\recipes\\baba-ganoush.md"
+        },
+        {
+          "query": "How quickly can I make a BBQ sauce from scratch?",
+          "source_recipe": "Barbeque Sauce",
+          "source_file": "C:\\PROGRAMOZAS\\CUBIX_EDU\\3_HET\\ai-asszisztens-webapp\\docs\\recipes\\barbeque-sauce.md"
+        },
+        {
+          "query": "Is there a simple BBQ sauce recipe that takes less than 10 minutes to prepare?",
+          "source_recipe": "Barbeque Sauce",
+          "source_file": "C:\\PROGRAMOZAS\\CUBIX_EDU\\3_HET\\ai-asszisztens-webapp\\docs\\recipes\\barbeque-sauce.md"
+        }
+      ]
+    }
+  }
+}

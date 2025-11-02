@@ -1,0 +1,446 @@
+{
+  "metadata": {
+    "total_tests": 25,
+    "top_k": 5,
+    "threshold": 0.2
+  },
+  "summary": {
+    "avg_precision": 0.21000000000000008,
+    "avg_recall": 0.9,
+    "avg_f1": 0.33599999999999997,
+    "avg_mrr": 0.8146666666666665,
+    "passed": 23,
+    "failed": 2,
+    "pass_rate": 0.92
+  },
+  "individual_results": [
+    {
+      "test_id": 1,
+      "query": "How much vacation time do I get?",
+      "category": "benefits",
+      "expected_documents": [
+        "Vacation and Sick Leave.md"
+      ],
+      "found_documents": [
+        "Vacation and Sick Leave.md"
+      ],
+      "retrieved_count": 5,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337,
+      "mrr": 0.5,
+      "top_similarity": 0.5107937011359247
+    },
+    {
+      "test_id": 2,
+      "query": "What is the parental leave policy?",
+      "category": "benefits",
+      "expected_documents": [
+        "New Parent Leave.md"
+      ],
+      "found_documents": [
+        "New Parent Leave.md"
+      ],
+      "retrieved_count": 5,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337,
+      "mrr": 1.0,
+      "top_similarity": 0.6206760591470023
+    },
+    {
+      "test_id": 3,
+      "query": "How does equity compensation work?",
+      "category": "compensation",
+      "expected_documents": [
+        "Salary and Equity Compensation.md",
+        "Guide to Your Equity.md"
+      ],
+      "found_documents": [
+        "Guide to Your Equity.md",
+        "Salary and Equity Compensation.md"
+      ],
+      "retrieved_count": 5,
+      "precision": 0.4,
+      "recall": 1.0,
+      "f1": 0.5714285714285715,
+      "mrr": 1.0,
+      "top_similarity": 0.5830558712201083
+    },
+    {
+      "test_id": 4,
+      "query": "What holidays does the company observe?",
+      "category": "benefits",
+      "expected_documents": [
+        "Holiday List.md"
+      ],
+      "found_documents": [
+        "Holiday List.md"
+      ],
+      "retrieved_count": 5,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337,
+      "mrr": 1.0,
+      "top_similarity": 0.4990797638893163
+    },
+    {
+      "test_id": 5,
+      "query": "Can I work remotely?",
+      "category": "work_policy",
+      "expected_documents": [
+        "Working Remotely.md"
+      ],
+      "found_documents": [
+        "Working Remotely.md"
+      ],
+      "retrieved_count": 5,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337,
+      "mrr": 1.0,
+      "top_similarity": 0.5433890495664457
+    },
+    {
+      "test_id": 6,
+      "query": "What health insurance is provided?",
+      "category": "benefits",
+      "expected_documents": [
+        "Healthcare and Disability Insurance.md"
+      ],
+      "found_documents": [
+        "Healthcare and Disability Insurance.md"
+      ],
+      "retrieved_count": 4,
+      "precision": 0.25,
+      "recall": 1.0,
+      "f1": 0.4,
+      "mrr": 1.0,
+      "top_similarity": 0.47161797925394777
+    },
+    {
+      "test_id": 7,
+      "query": "What are the company values?",
+      "category": "company_culture",
+      "expected_documents": [
+        "Clef Values.md",
+        "Mission Statement.md"
+      ],
+      "found_documents": [
+        "Clef Values.md"
+      ],
+      "retrieved_count": 5,
+      "precision": 0.2,
+      "recall": 0.5,
+      "f1": 0.28571428571428575,
+      "mrr": 0.2,
+      "top_similarity": 0.5788426995277405
+    },
+    {
+      "test_id": 8,
+      "query": "How do I file a complaint?",
+      "category": "hr_policy",
+      "expected_documents": [
+        "Complaint Policy.md"
+      ],
+      "found_documents": [
+        "Complaint Policy.md"
+      ],
+      "retrieved_count": 5,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337,
+      "mrr": 1.0,
+      "top_similarity": 0.4849930261077595
+    },
+    {
+      "test_id": 9,
+      "query": "What is the interview process?",
+      "category": "hiring",
+      "expected_documents": [
+        "Interview Process.md"
+      ],
+      "found_documents": [
+        "Interview Process.md"
+      ],
+      "retrieved_count": 5,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337,
+      "mrr": 1.0,
+      "top_similarity": 0.5817071698061067
+    },
+    {
+      "test_id": 10,
+      "query": "Can I take a sabbatical?",
+      "category": "benefits",
+      "expected_documents": [
+        "Sabbatical.md"
+      ],
+      "found_documents": [
+        "Sabbatical.md"
+      ],
+      "retrieved_count": 5,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337,
+      "mrr": 1.0,
+      "top_similarity": 0.6580887248410361
+    },
+    {
+      "test_id": 11,
+      "query": "What is the continuing education policy?",
+      "category": "benefits",
+      "expected_documents": [
+        "Continuing Education.md"
+      ],
+      "found_documents": [
+        "Continuing Education.md"
+      ],
+      "retrieved_count": 5,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337,
+      "mrr": 1.0,
+      "top_similarity": 0.48833407496410586
+    },
+    {
+      "test_id": 12,
+      "query": "How do referral bonuses work?",
+      "category": "benefits",
+      "expected_documents": [
+        "Referral Bonuses.md"
+      ],
+      "found_documents": [
+        "Referral Bonuses.md"
+      ],
+      "retrieved_count": 5,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337,
+      "mrr": 1.0,
+      "top_similarity": 0.6041875009760261
+    },
+    {
+      "test_id": 13,
+      "query": "What does at-will employment mean?",
+      "category": "employment",
+      "expected_documents": [
+        "At-Will Employment.md"
+      ],
+      "found_documents": [
+        "At-Will Employment.md"
+      ],
+      "retrieved_count": 5,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337,
+      "mrr": 1.0,
+      "top_similarity": 0.6813827563156353
+    },
+    {
+      "test_id": 14,
+      "query": "What is the equal opportunity policy?",
+      "category": "hr_policy",
+      "expected_documents": [
+        "Equal Opportunity Employment.md"
+      ],
+      "found_documents": [
+        "Equal Opportunity Employment.md"
+      ],
+      "retrieved_count": 5,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337,
+      "mrr": 1.0,
+      "top_similarity": 0.5562747022159154
+    },
+    {
+      "test_id": 15,
+      "query": "What are OKRs?",
+      "category": "operations",
+      "expected_documents": [
+        "Objectives and Key Results.md"
+      ],
+      "found_documents": [],
+      "retrieved_count": 5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0,
+      "mrr": 0.0,
+      "top_similarity": 0.6825895716303344
+    },
+    {
+      "test_id": 16,
+      "query": "How do one-on-ones work?",
+      "category": "operations",
+      "expected_documents": [
+        "One on Ones.md"
+      ],
+      "found_documents": [
+        "One on Ones.md"
+      ],
+      "retrieved_count": 5,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337,
+      "mrr": 1.0,
+      "top_similarity": 0.6416133450981003
+    },
+    {
+      "test_id": 17,
+      "query": "What is the drug and alcohol policy?",
+      "category": "hr_policy",
+      "expected_documents": [
+        "Drug and Alcohol Policy.md"
+      ],
+      "found_documents": [
+        "Drug and Alcohol Policy.md"
+      ],
+      "retrieved_count": 5,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337,
+      "mrr": 1.0,
+      "top_similarity": 0.6424116492271469
+    },
+    {
+      "test_id": 18,
+      "query": "How do I handle onboarding?",
+      "category": "onboarding",
+      "expected_documents": [
+        "Onboarding.md",
+        "Welcome to Clef.md"
+      ],
+      "found_documents": [
+        "Onboarding.md",
+        "Welcome to Clef.md"
+      ],
+      "retrieved_count": 5,
+      "precision": 0.4,
+      "recall": 1.0,
+      "f1": 0.5714285714285715,
+      "mrr": 1.0,
+      "top_similarity": 0.5656079053878784
+    },
+    {
+      "test_id": 19,
+      "query": "What is the budgeting process?",
+      "category": "operations",
+      "expected_documents": [
+        "Budgeting.md"
+      ],
+      "found_documents": [
+        "Budgeting.md"
+      ],
+      "retrieved_count": 5,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337,
+      "mrr": 1.0,
+      "top_similarity": 0.5189370048996561
+    },
+    {
+      "test_id": 20,
+      "query": "How do we share files?",
+      "category": "operations",
+      "expected_documents": [
+        "Sharing Files.md"
+      ],
+      "found_documents": [
+        "Sharing Files.md"
+      ],
+      "retrieved_count": 5,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337,
+      "mrr": 1.0,
+      "top_similarity": 0.5297085011352896
+    },
+    {
+      "test_id": 21,
+      "query": "What happens during hack weeks?",
+      "category": "company_culture",
+      "expected_documents": [
+        "Hack Weeks.md"
+      ],
+      "found_documents": [
+        "Hack Weeks.md"
+      ],
+      "retrieved_count": 5,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337,
+      "mrr": 1.0,
+      "top_similarity": 0.7131012678146413
+    },
+    {
+      "test_id": 22,
+      "query": "How are meetings run effectively?",
+      "category": "operations",
+      "expected_documents": [
+        "Effective Meetings.md"
+      ],
+      "found_documents": [
+        "Effective Meetings.md"
+      ],
+      "retrieved_count": 5,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337,
+      "mrr": 1.0,
+      "top_similarity": 0.6002279698916667
+    },
+    {
+      "test_id": 23,
+      "query": "What is the code of conduct?",
+      "category": "hr_policy",
+      "expected_documents": [
+        "Code of Conduct in the Community.md"
+      ],
+      "found_documents": [
+        "Code of Conduct in the Community.md"
+      ],
+      "retrieved_count": 5,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1": 0.33333333333333337,
+      "mrr": 0.3333333333333333,
+      "top_similarity": 0.5038251726679472
+    },
+    {
+      "test_id": 24,
+      "query": "How does communication work at Clef?",
+      "category": "company_culture",
+      "expected_documents": [
+        "Communication and Transparency.md"
+      ],
+      "found_documents": [],
+      "retrieved_count": 5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0,
+      "mrr": 0.0,
+      "top_similarity": 0.6255655884742737
+    },
+    {
+      "test_id": 25,
+      "query": "What sick leave is available?",
+      "category": "benefits",
+      "expected_documents": [
+        "Vacation and Sick Leave.md",
+        "Other Protected Absences.md"
+      ],
+      "found_documents": [
+        "Vacation and Sick Leave.md",
+        "Other Protected Absences.md"
+      ],
+      "retrieved_count": 5,
+      "precision": 0.4,
+      "recall": 1.0,
+      "f1": 0.5714285714285715,
+      "mrr": 0.3333333333333333,
+      "top_similarity": 0.5568835901285291
+    }
+  ]
+}

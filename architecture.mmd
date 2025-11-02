@@ -1,0 +1,99 @@
+graph TB
+    User[User HR Employee] --> Frontend[Next.js Frontend]
+
+    Frontend --> ChatUI[Chat UI]
+    Frontend --> UploadUI[Upload UI]
+    Frontend --> MonitorUI[Monitoring UI]
+
+    ChatUI --> ChatAPI[Chat API]
+    UploadUI --> UploadAPI[Upload API]
+    MonitorUI --> MonitorAPI[Monitoring API]
+
+    ChatAPI --> QueryEmbed[OpenAI Embedding]
+
+    QueryEmbed --> RAGPipeline[RAG Pipeline]
+
+    RAGPipeline --> Stage1[Stage 1 Similarity]
+    RAGPipeline --> Stage2[Stage 2 Rerank]
+
+    Stage1 --> Top15[Top 15 Chunks]
+    Top15 --> Stage2
+
+    Stage2 --> Top5[Top 5 Chunks]
+    Stage2 -.Fallback.-> Similarity[Similarity Only]
+    Similarity -.-> Top5
+
+    Stage1 --> DB[(PostgreSQL pgvector)]
+
+    DB --> ResourcesTable[Resources Table]
+    DB --> EmbeddingsTable[Embeddings Table]
+    DB --> SessionsTable[Sessions Table]
+    DB --> MessagesTable[Messages Table]
+    DB --> RequestsTable[Requests Table]
+    DB --> EvaluationsTable[Evaluations Table]
+
+    UploadAPI --> ResourcesTable
+    UploadAPI --> EmbeddingsTable
+
+    Top5 --> SystemPrompt[System Prompt]
+    SystemPrompt --> LLM[Google Gemini]
+
+    LLM --> Tools[Tools]
+    Tools --> GetInfo[getInformation]
+    Tools --> AddRes[addResource]
+
+    GetInfo --> RAGPipeline
+
+    LLM --> Response[Response]
+    Response --> User
+
+    ChatAPI --> Tracking[Request Tracking]
+
+    Tracking --> TokenTrack[Token Usage]
+    Tracking --> CostTrack[Cost Calculation]
+    Tracking --> LatencyTrack[Latency Metrics]
+    Tracking --> RerankTrack[Rerank Metrics]
+
+    TokenTrack --> RequestsTable
+    CostTrack --> RequestsTable
+    LatencyTrack --> RequestsTable
+    RerankTrack --> RequestsTable
+
+    RequestsTable --> SessionsTable
+
+    MonitorAPI --> Dashboard[Dashboard]
+    Dashboard --> MetricsGrid[Metrics Cards]
+    Dashboard --> Charts[Charts]
+    Dashboard --> SessionMgmt[Session Management]
+
+    EvaluationsTable --> EvalSummary[Evaluation Summary]
+
+    EvalSummary --> RAGEval[RAG Level 92 percent]
+    EvalSummary --> PromptEval[Prompt Level 11 percent]
+    EvalSummary --> AppEval[App Level 90 percent]
+
+    RAGEval --> GoldenRAG[RAG Test Cases]
+    PromptEval --> GoldenPrompt[Prompt Test Cases]
+    AppEval --> GoldenApp[App Test Cases]
+
+    Dashboard --> EvalSummary
+
+    style User fill:#E3F2FD
+    style DB fill:#4CAF50
+    style LLM fill:#FF9800
+    style RAGPipeline fill:#2196F3
+    style SystemPrompt fill:#F44336
+    style Dashboard fill:#9C27B0
+    style PromptEval fill:#FFEB3B
+
+    style Stage1 fill:#B3E5FC
+    style Stage2 fill:#B3E5FC
+    style Top5 fill:#81C784
+    style Top15 fill:#FFE082
+
+    style ResourcesTable fill:#C8E6C9
+    style EmbeddingsTable fill:#C8E6C9
+    style SessionsTable fill:#BBDEFB
+    style MessagesTable fill:#BBDEFB
+    style RequestsTable fill:#FFE0B2
+    style EvaluationsTable fill:#F8BBD0

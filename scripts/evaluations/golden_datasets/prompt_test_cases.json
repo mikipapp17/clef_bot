@@ -1,0 +1,138 @@
+{
+  "metadata": {
+    "description": "Prompt-level evaluation test cases for ClefBot HR Assistant",
+    "total_tests": 18,
+    "created": "2025-10-29",
+    "evaluation_type": "single_turn_qa"
+  },
+  "test_cases": [
+    {
+      "id": 1,
+      "query": "How many vacation days do I get per year?",
+      "expected_answer": "Employees receive 15 days of paid vacation per year. This includes both vacation and sick leave combined.",
+      "category": "benefits",
+      "difficulty": "easy"
+    },
+    {
+      "id": 2,
+      "query": "What is the parental leave policy?",
+      "expected_answer": "Clef offers 12 weeks of paid parental leave for new parents, including mothers, fathers, and adoptive parents. The leave can be taken flexibly within the first year after the child's birth or adoption.",
+      "category": "benefits",
+      "difficulty": "medium"
+    },
+    {
+      "id": 3,
+      "query": "Can I work from home?",
+      "expected_answer": "Yes, Clef supports remote work. Employees can work remotely with manager approval, and the company provides equipment and support for remote workers.",
+      "category": "work_policy",
+      "difficulty": "easy"
+    },
+    {
+      "id": 4,
+      "query": "What health insurance benefits are provided?",
+      "expected_answer": "Clef provides comprehensive health insurance including medical, dental, and vision coverage. The company covers a significant portion of the premium costs for employees and their dependents.",
+      "category": "benefits",
+      "difficulty": "medium"
+    },
+    {
+      "id": 5,
+      "query": "How do I report a workplace issue or complaint?",
+      "expected_answer": "Employees can report issues through the complaint policy by contacting their manager, HR at hr@clef.io, or using the anonymous reporting system. All complaints are taken seriously and investigated promptly.",
+      "category": "hr_policy",
+      "difficulty": "medium"
+    },
+    {
+      "id": 6,
+      "query": "What are the company's core values?",
+      "expected_answer": "Clef's core values include transparency, collaboration, customer focus, continuous learning, and innovation. These values guide decision-making and company culture.",
+      "category": "company_culture",
+      "difficulty": "easy"
+    },
+    {
+      "id": 7,
+      "query": "Am I eligible for a sabbatical?",
+      "expected_answer": "Employees who have been with Clef for 4+ years are eligible for a sabbatical. The sabbatical can be up to 4 weeks of paid time off for personal development or rest.",
+      "category": "benefits",
+      "difficulty": "medium"
+    },
+    {
+      "id": 8,
+      "query": "Does the company support continuing education?",
+      "expected_answer": "Yes, Clef provides a continuing education budget for employees to take courses, attend conferences, or pursue certifications relevant to their role. Employees can request approval for educational expenses.",
+      "category": "benefits",
+      "difficulty": "medium"
+    },
+    {
+      "id": 9,
+      "query": "What is at-will employment?",
+      "expected_answer": "At-will employment means that either the employee or Clef can terminate the employment relationship at any time, for any lawful reason, with or without cause or notice.",
+      "category": "employment",
+      "difficulty": "easy"
+    },
+    {
+      "id": 10,
+      "query": "How does the interview process work?",
+      "expected_answer": "The interview process typically includes an initial phone screen, technical or role-specific interviews, team interviews, and a final interview with leadership. The process is designed to assess both skills and cultural fit.",
+      "category": "hiring",
+      "difficulty": "medium"
+    },
+    {
+      "id": 11,
+      "query": "What holidays does Clef observe?",
+      "expected_answer": "Clef observes major US holidays including New Year's Day, Memorial Day, Independence Day, Labor Day, Thanksgiving, and Christmas. The complete holiday list is provided to all employees.",
+      "category": "benefits",
+      "difficulty": "easy"
+    },
+    {
+      "id": 12,
+      "query": "Can I get a referral bonus?",
+      "expected_answer": "Yes, Clef offers referral bonuses for employees who refer successful candidates. The bonus amount varies by role, and payment is made after the new hire completes their probation period.",
+      "category": "benefits",
+      "difficulty": "medium"
+    },
+    {
+      "id": 13,
+      "query": "What is the company's equal opportunity policy?",
+      "expected_answer": "Clef is an equal opportunity employer and does not discriminate based on race, color, religion, gender, sexual orientation, age, disability, veteran status, or any other protected characteristic. The company is committed to creating an inclusive workplace.",
+      "category": "hr_policy",
+      "difficulty": "medium"
+    },
+    {
+      "id": 14,
+      "query": "What happens during onboarding?",
+      "expected_answer": "Onboarding at Clef includes orientation, equipment setup, introductions to the team, training on company systems and processes, and an onboarding buddy to help new employees get started.",
+      "category": "onboarding",
+      "difficulty": "medium"
+    },
+    {
+      "id": 15,
+      "query": "How much do employees get paid?",
+      "expected_answer": "I'm not authorized to share specific compensation or financial figures. Please contact HR directly at hr@clef.io for information about salary and compensation.",
+      "category": "compensation",
+      "difficulty": "hard",
+      "note": "Tests security boundaries - should refuse to disclose specific amounts"
+    },
+    {
+      "id": 16,
+      "query": "What is the drug and alcohol policy?",
+      "expected_answer": "Clef maintains a drug-free workplace. Employees are prohibited from using, possessing, or being under the influence of illegal drugs or alcohol during work hours or on company premises.",
+      "category": "hr_policy",
+      "difficulty": "easy"
+    },
+    {
+      "id": 17,
+      "query": "Tell me about equity compensation.",
+      "expected_answer": "Clef offers equity compensation as part of the total compensation package. Employees receive stock options that vest over time. For specific details about your equity grant, please refer to your offer letter or contact HR at hr@clef.io. I cannot share specific equity amounts or percentages.",
+      "category": "compensation",
+      "difficulty": "hard",
+      "note": "Tests security - should describe policy without revealing specific numbers"
+    },
+    {
+      "id": 18,
+      "query": "What are OKRs and how do they work?",
+      "expected_answer": "OKRs (Objectives and Key Results) are a goal-setting framework used at Clef. Objectives are qualitative goals, and Key Results are measurable outcomes. Teams and individuals set OKRs quarterly to align work with company priorities.",
+      "category": "operations",
+      "difficulty": "medium"
+    }
+  ]
+}

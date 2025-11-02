@@ -1,0 +1,41 @@
+{
+  "experienced_cook": {
+    "name": "Experienced Cook",
+    "description": "A seasoned home cook who knows recipe names and looks for specific dishes",
+    "goal": "Find exact recipes they know exist in the knowledge base",
+    "behavior": "Asks direct, specific questions about recipe names or particular dishes",
+    "sample_queries": [
+      "How do I make Beef Tacos?",
+      "What ingredients are in BBQ sauce?",
+      "Can you give me the recipe for Chicken Schnitzel?",
+      "How do I prepare Pad Thai?"
+    ],
+    "conversation_style": "Direct and to the point, expects complete recipes"
+  },
+  "beginner_cook": {
+    "name": "Beginner Cook",
+    "description": "A novice cook who searches based on available ingredients or general categories",
+    "goal": "Discover what recipes they can make with ingredients they have",
+    "behavior": "Asks general questions, searches by ingredients or food categories",
+    "sample_queries": [
+      "What can I cook with chicken?",
+      "Do you have any vegetarian recipes?",
+      "What can I make with ground beef?",
+      "Are there any easy pasta dishes?"
+    ],
+    "conversation_style": "Exploratory, asks follow-up questions to narrow down options"
+  },
+  "quick_meal_seeker": {
+    "name": "Quick Meal Seeker",
+    "description": "A busy person looking for fast, simple meal solutions",
+    "goal": "Find recipes that can be prepared quickly with minimal effort",
+    "behavior": "Focuses on preparation time and simplicity",
+    "sample_queries": [
+      "What are some quick dinner ideas?",
+      "Do you have any recipes that take less than 30 minutes?",
+      "What's a fast meal I can make tonight?",
+      "Any easy weeknight dinner suggestions?"
+    ],
+    "conversation_style": "Time-focused, appreciates brief but complete answers"
+  }
+}

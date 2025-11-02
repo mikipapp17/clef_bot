@@ -1,0 +1,1 @@
+ALTER TABLE "requests" ALTER COLUMN "cost" SET DATA TYPE numeric(15, 10);

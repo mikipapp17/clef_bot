@@ -1,0 +1,159 @@
+{
+  "metadata": {
+    "description": "RAG-level evaluation test cases for ClefBot HR Assistant",
+    "total_tests": 25,
+    "created": "2025-10-29"
+  },
+  "test_cases": [
+    {
+      "id": 1,
+      "query": "How much vacation time do I get?",
+      "expected_documents": ["Vacation and Sick Leave.md"],
+      "category": "benefits"
+    },
+    {
+      "id": 2,
+      "query": "What is the parental leave policy?",
+      "expected_documents": ["New Parent Leave.md"],
+      "category": "benefits"
+    },
+    {
+      "id": 3,
+      "query": "How does equity compensation work?",
+      "expected_documents": ["Salary and Equity Compensation.md", "Guide to Your Equity.md"],
+      "category": "compensation"
+    },
+    {
+      "id": 4,
+      "query": "What holidays does the company observe?",
+      "expected_documents": ["Holiday List.md"],
+      "category": "benefits"
+    },
+    {
+      "id": 5,
+      "query": "Can I work remotely?",
+      "expected_documents": ["Working Remotely.md"],
+      "category": "work_policy"
+    },
+    {
+      "id": 6,
+      "query": "What health insurance is provided?",
+      "expected_documents": ["Healthcare and Disability Insurance.md"],
+      "category": "benefits"
+    },
+    {
+      "id": 7,
+      "query": "What are the company values?",
+      "expected_documents": ["Clef Values.md", "Mission Statement.md"],
+      "category": "company_culture"
+    },
+    {
+      "id": 8,
+      "query": "How do I file a complaint?",
+      "expected_documents": ["Complaint Policy.md"],
+      "category": "hr_policy"
+    },
+    {
+      "id": 9,
+      "query": "What is the interview process?",
+      "expected_documents": ["Interview Process.md"],
+      "category": "hiring"
+    },
+    {
+      "id": 10,
+      "query": "Can I take a sabbatical?",
+      "expected_documents": ["Sabbatical.md"],
+      "category": "benefits"
+    },
+    {
+      "id": 11,
+      "query": "What is the continuing education policy?",
+      "expected_documents": ["Continuing Education.md"],
+      "category": "benefits"
+    },
+    {
+      "id": 12,
+      "query": "How do referral bonuses work?",
+      "expected_documents": ["Referral Bonuses.md"],
+      "category": "benefits"
+    },
+    {
+      "id": 13,
+      "query": "What does at-will employment mean?",
+      "expected_documents": ["At-Will Employment.md"],
+      "category": "employment"
+    },
+    {
+      "id": 14,
+      "query": "What is the equal opportunity policy?",
+      "expected_documents": ["Equal Opportunity Employment.md"],
+      "category": "hr_policy"
+    },
+    {
+      "id": 15,
+      "query": "What are OKRs?",
+      "expected_documents": ["Objectives and Key Results.md"],
+      "category": "operations"
+    },
+    {
+      "id": 16,
+      "query": "How do one-on-ones work?",
+      "expected_documents": ["One on Ones.md"],
+      "category": "operations"
+    },
+    {
+      "id": 17,
+      "query": "What is the drug and alcohol policy?",
+      "expected_documents": ["Drug and Alcohol Policy.md"],
+      "category": "hr_policy"
+    },
+    {
+      "id": 18,
+      "query": "How do I handle onboarding?",
+      "expected_documents": ["Onboarding.md", "Welcome to Clef.md"],
+      "category": "onboarding"
+    },
+    {
+      "id": 19,
+      "query": "What is the budgeting process?",
+      "expected_documents": ["Budgeting.md"],
+      "category": "operations"
+    },
+    {
+      "id": 20,
+      "query": "How do we share files?",
+      "expected_documents": ["Sharing Files.md"],
+      "category": "operations"
+    },
+    {
+      "id": 21,
+      "query": "What happens during hack weeks?",
+      "expected_documents": ["Hack Weeks.md"],
+      "category": "company_culture"
+    },
+    {
+      "id": 22,
+      "query": "How are meetings run effectively?",
+      "expected_documents": ["Effective Meetings.md"],
+      "category": "operations"
+    },
+    {
+      "id": 23,
+      "query": "What is the code of conduct?",
+      "expected_documents": ["Code of Conduct in the Community.md"],
+      "category": "hr_policy"
+    },
+    {
+      "id": 24,
+      "query": "How does communication work at Clef?",
+      "expected_documents": ["Communication and Transparency.md"],
+      "category": "company_culture"
+    },
+    {
+      "id": 25,
+      "query": "What sick leave is available?",
+      "expected_documents": ["Vacation and Sick Leave.md", "Other Protected Absences.md"],
+      "category": "benefits"
+    }
+  ]
+}
